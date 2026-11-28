@@ -9,3 +9,4 @@
 <h2 align="center">Github Stats</h2>
 
 ![calderknox's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=calderknox&theme=github)
+![Top Lngs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=calderknox&theme=github)
